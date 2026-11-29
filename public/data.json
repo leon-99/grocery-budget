@@ -524,6 +524,12 @@
       "time": "20:36",
       "shop": "New West Zone Supermarket",
       "amount": 135.93
+    },
+    {
+      "date": "2026-11-29",
+      "time": "10:02",
+      "shop": "Food Day Spmkt",
+      "amount": 14.48
     }
   ]
 }
