@@ -533,9 +533,27 @@
     },
     {
       "date": "2026-11-29",
+      "time": "19:13",
+      "shop": "Spinneys City Tower",
+      "amount": 16.0
+    },
+    {
+      "date": "2026-11-29",
       "time": "19:28",
       "shop": "West Zone Fresh",
       "amount": 17.45
+    },
+    {
+      "date": "2026-11-30",
+      "time": "08:47",
+      "shop": "Prime Towers Supermarket",
+      "amount": 7.0
+    },
+    {
+      "date": "2026-11-30",
+      "time": "10:25",
+      "shop": "Food Day Spmkt",
+      "amount": 11.0
     }
   ]
 }
