@@ -554,6 +554,18 @@
       "time": "10:25",
       "shop": "Food Day Spmkt",
       "amount": 11.0
+    },
+    {
+      "date": "2026-12-01",
+      "time": "11:54",
+      "shop": "Koukh Al Shay Cafeteria",
+      "amount": 30.0
+    },
+    {
+      "date": "2026-12-01",
+      "time": "13:08",
+      "shop": "KFC Sheikh Zayed Road",
+      "amount": 12.0
     }
   ]
 }
