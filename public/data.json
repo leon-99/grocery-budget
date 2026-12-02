@@ -572,6 +572,12 @@
       "time": "08:45",
       "shop": "Prime Towers Supermarket",
       "amount": 6.75
+    },
+    {
+      "date": "2026-12-02",
+      "time": "12:00",
+      "shop": "Food Day Spmkt",
+      "amount": 42.19
     }
   ]
 }
