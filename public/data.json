@@ -578,6 +578,12 @@
       "time": "12:00",
       "shop": "Food Day Spmkt",
       "amount": 42.19
+    },
+    {
+      "date": "2026-12-02",
+      "time": "18:59",
+      "shop": "Families Mart",
+      "amount": 7.0
     }
   ]
 }
