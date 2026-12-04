@@ -590,6 +590,12 @@
       "time": "21:35",
       "shop": "The Pablo Cafeteria",
       "amount": 3.0
+    },
+    {
+      "date": "2026-12-04",
+      "time": "18:29",
+      "shop": "KFC",
+      "amount": 24.0
     }
   ]
 }
