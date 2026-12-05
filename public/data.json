@@ -614,6 +614,24 @@
       "time": "08:40",
       "shop": "Prime Towers Supermarket",
       "amount": 6.75
+    },
+    {
+      "date": "2026-12-05",
+      "time": "18:03",
+      "shop": "Quickerr by Choithrams",
+      "amount": 10.95
+    },
+    {
+      "date": "2026-12-05",
+      "time": "13:19",
+      "shop": "Multi Mart Supermarket",
+      "amount": 3.0
+    },
+    {
+      "date": "2026-12-05",
+      "time": "12:49",
+      "shop": "West Zone Fresh Supermarket",
+      "amount": 11.45
     }
   ]
 }
