@@ -632,6 +632,12 @@
       "time": "12:49",
       "shop": "West Zone Fresh Supermarket",
       "amount": 11.45
+    },
+    {
+      "date": "2026-12-05",
+      "time": "21:33",
+      "shop": "Multi Mart Supermarket",
+      "amount": 6.25
     }
   ]
 }
