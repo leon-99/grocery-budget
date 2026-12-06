@@ -644,6 +644,12 @@
       "time": "08:39",
       "shop": "Prime Towers Supermarket",
       "amount": 1.00
+    },
+    {
+      "date": "2026-12-06",
+      "time": "09:45",
+      "shop": "New Era Supermarket",
+      "amount": 16.75
     }
   ]
 }
