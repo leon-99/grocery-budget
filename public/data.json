@@ -656,6 +656,12 @@
       "time": "21:13",
       "shop": "New Era Supermarket",
       "amount": 9.75
+    },
+    {
+      "date": "2026-12-07",
+      "time": "20:44",
+      "shop": "Multi Mart",
+      "amount": 1.50
     }
   ]
 }
