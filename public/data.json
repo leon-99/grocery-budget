@@ -650,6 +650,12 @@
       "time": "09:45",
       "shop": "New Era Supermarket",
       "amount": 16.75
+    },
+    {
+      "date": "2026-12-06",
+      "time": "21:13",
+      "shop": "New Era Supermarket",
+      "amount": 9.75
     }
   ]
 }
