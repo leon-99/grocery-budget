@@ -626,6 +626,18 @@
       "time": "14:46",
       "shop": "Fine Towers Supermarket",
       "amount": 9.99
+    },
+    {
+      "date": "2026-12-08",
+      "time": "14:23",
+      "shop": "WNZ West Zone Supermarket",
+      "amount": 8.20
+    },
+    {
+      "date": "2026-12-08",
+      "time": "14:30",
+      "shop": "West Zone Fresh",
+      "amount": 12.95
     }
   ]
 }
