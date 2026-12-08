@@ -620,6 +620,12 @@
       "time": "10:30",
       "shop": "Aqsa Al Madeena Supermarket",
       "amount": 59.21
+    },
+    {
+      "date": "2026-12-08",
+      "time": "14:46",
+      "shop": "Fine Towers Supermarket",
+      "amount": 9.99
     }
   ]
 }
