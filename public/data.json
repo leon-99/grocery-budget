@@ -668,6 +668,12 @@
       "time": "12:00",
       "shop": "Food Day Spmkt",
       "amount": 10.50
+    },
+    {
+      "date": "2026-12-08",
+      "time": "09:40",
+      "shop": "Prime Towers Supermarket",
+      "amount": 23.50
     }
   ]
 }
