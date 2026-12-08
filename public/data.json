@@ -610,66 +610,6 @@
       "amount": 41.0
     },
     {
-      "date": "2026-12-05",
-      "time": "08:40",
-      "shop": "Prime Towers Supermarket",
-      "amount": 6.75
-    },
-    {
-      "date": "2026-12-05",
-      "time": "18:03",
-      "shop": "Quickerr by Choithrams",
-      "amount": 10.95
-    },
-    {
-      "date": "2026-12-05",
-      "time": "13:19",
-      "shop": "Multi Mart Supermarket",
-      "amount": 3.0
-    },
-    {
-      "date": "2026-12-05",
-      "time": "12:49",
-      "shop": "West Zone Fresh Supermarket",
-      "amount": 11.45
-    },
-    {
-      "date": "2026-12-05",
-      "time": "21:33",
-      "shop": "Multi Mart Supermarket",
-      "amount": 6.25
-    },
-    {
-      "date": "2026-12-06",
-      "time": "08:39",
-      "shop": "Prime Towers Supermarket",
-      "amount": 1.00
-    },
-    {
-      "date": "2026-12-06",
-      "time": "09:45",
-      "shop": "New Era Supermarket",
-      "amount": 16.75
-    },
-    {
-      "date": "2026-12-06",
-      "time": "21:13",
-      "shop": "New Era Supermarket",
-      "amount": 9.75
-    },
-    {
-      "date": "2026-12-07",
-      "time": "20:44",
-      "shop": "Multi Mart",
-      "amount": 1.50
-    },
-    {
-      "date": "2026-12-06",
-      "time": "12:00",
-      "shop": "Food Day Spmkt",
-      "amount": 10.50
-    },
-    {
       "date": "2026-12-08",
       "time": "09:40",
       "shop": "Prime Towers Supermarket",
