@@ -662,6 +662,12 @@
       "time": "20:44",
       "shop": "Multi Mart",
       "amount": 1.50
+    },
+    {
+      "date": "2026-12-06",
+      "time": "12:00",
+      "shop": "Food Day Spmkt",
+      "amount": 10.50
     }
   ]
 }
