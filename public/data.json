@@ -638,6 +638,12 @@
       "time": "14:30",
       "shop": "West Zone Fresh",
       "amount": 12.95
+    },
+    {
+      "date": "2026-12-09",
+      "time": "11:05",
+      "shop": "Prime Towers Supermarket",
+      "amount": 7.25
     }
   ]
 }
