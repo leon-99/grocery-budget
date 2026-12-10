@@ -650,6 +650,12 @@
       "time": "12:00",
       "shop": "Food Day Spmkt",
       "amount": 35.82
+    },
+    {
+      "date": "2026-12-09",
+      "time": "22:59",
+      "shop": "Food Day Spmkt",
+      "amount": 7.50
     }
   ]
 }
