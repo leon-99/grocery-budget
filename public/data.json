@@ -650,6 +650,18 @@
       "time": "12:00",
       "shop": "Food Day Spmkt",
       "amount": 35.82
+    },
+    {
+      "date": "2026-12-10",
+      "time": "12:00",
+      "shop": "New West Zone Supermarket",
+      "amount": 125.29
+    },
+    {
+      "date": "2026-12-10",
+      "time": "15:20",
+      "shop": "Corn snack",
+      "amount": 5.00
     }
   ]
 }
