@@ -668,6 +668,12 @@
       "time": "22:58",
       "shop": "Prime Towers Supermarket",
       "amount": 4.25
+    },
+    {
+      "date": "2026-12-12",
+      "time": "16:01",
+      "shop": "Jubilee Restaurant",
+      "amount": 9.00
     }
   ]
 }
