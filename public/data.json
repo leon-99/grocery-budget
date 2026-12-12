@@ -662,6 +662,12 @@
       "time": "15:20",
       "shop": "Corn snack",
       "amount": 5.00
+    },
+    {
+      "date": "2026-12-11",
+      "time": "22:58",
+      "shop": "Prime Towers Supermarket",
+      "amount": 4.25
     }
   ]
 }
