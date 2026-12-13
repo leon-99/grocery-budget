@@ -680,6 +680,12 @@
       "time": "23:10",
       "shop": "Prime Towers Supermarket",
       "amount": 12.25
+    },
+    {
+      "date": "2026-12-13",
+      "time": "15:48",
+      "shop": "Families Mart",
+      "amount": 10.00
     }
   ]
 }
