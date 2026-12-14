@@ -746,6 +746,12 @@
       "time": "21:10",
       "shop": "Star Express Supermarket",
       "amount": 1.00
+    },
+    {
+      "date": "2026-12-14",
+      "time": "20:17",
+      "shop": "Food Day Spmkt",
+      "amount": 3.00
     }
   ]
 }
