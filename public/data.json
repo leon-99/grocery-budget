@@ -686,6 +686,48 @@
       "time": "15:48",
       "shop": "Families Mart",
       "amount": 10.00
+    },
+    {
+      "date": "2026-12-11",
+      "time": "12:00",
+      "shop": "Food Day Spmkt",
+      "amount": 23.50
+    },
+    {
+      "date": "2026-12-12",
+      "time": "12:00",
+      "shop": "Fine Towers Supermarket",
+      "amount": 29.50
+    },
+    {
+      "date": "2026-12-12",
+      "time": "12:05",
+      "shop": "The Pablo Cafeteria",
+      "amount": 3.00
+    },
+    {
+      "date": "2026-12-14",
+      "time": "12:00",
+      "shop": "Wenchao Hypermarket",
+      "amount": 20.75
+    },
+    {
+      "date": "2026-12-14",
+      "time": "12:05",
+      "shop": "Fine Towers Supermarket",
+      "amount": 9.00
+    },
+    {
+      "date": "2026-12-14",
+      "time": "12:10",
+      "shop": "Fine Towers Supermarket",
+      "amount": 28.29
+    },
+    {
+      "date": "2026-12-14",
+      "time": "17:05",
+      "shop": "Viva Port Saeed",
+      "amount": 27.97
     }
   ]
 }
