@@ -728,6 +728,18 @@
       "time": "17:05",
       "shop": "Viva Port Saeed",
       "amount": 27.97
+    },
+    {
+      "date": "2026-12-10",
+      "time": "23:05",
+      "shop": "Food Day Spmkt",
+      "amount": 4.50
+    },
+    {
+      "date": "2026-12-12",
+      "time": "10:34",
+      "shop": "Prime Towers Supermarket",
+      "amount": 8.00
     }
   ]
 }
