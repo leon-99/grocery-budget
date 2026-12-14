@@ -740,6 +740,12 @@
       "time": "10:34",
       "shop": "Prime Towers Supermarket",
       "amount": 8.00
+    },
+    {
+      "date": "2026-12-14",
+      "time": "21:10",
+      "shop": "Star Express Supermarket",
+      "amount": 1.00
     }
   ]
 }
