@@ -764,6 +764,18 @@
       "time": "12:05",
       "shop": "Unique Tower Supermarket",
       "amount": 8.75
+    },
+    {
+      "date": "2026-12-16",
+      "time": "12:00",
+      "shop": "Almond Ladies Tailoring",
+      "amount": 12.00
+    },
+    {
+      "date": "2026-12-18",
+      "time": "12:00",
+      "shop": "Food Day Spmkt",
+      "amount": 46.00
     }
   ]
 }
