@@ -794,6 +794,18 @@
       "time": "12:00",
       "shop": "West Zone Fresh Supermarket",
       "amount": 65.50
+    },
+    {
+      "date": "2026-12-19",
+      "time": "22:50",
+      "shop": "Tea Station Cafeteria",
+      "amount": 4.75
+    },
+    {
+      "date": "2026-12-20",
+      "time": "12:00",
+      "shop": "Fine Towers Supermarket",
+      "amount": 9.00
     }
   ]
 }
