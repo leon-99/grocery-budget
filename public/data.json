@@ -806,6 +806,12 @@
       "time": "12:00",
       "shop": "Fine Towers Supermarket",
       "amount": 9.00
+    },
+    {
+      "date": "2026-12-20",
+      "time": "22:57",
+      "shop": "Star Express Supermarket",
+      "amount": 8.50
     }
   ]
 }
