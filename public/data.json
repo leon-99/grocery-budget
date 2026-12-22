@@ -836,6 +836,12 @@
       "time": "15:13",
       "shop": "Aqsa Al Madeena Supermarket",
       "amount": 68.21
+    },
+    {
+      "date": "2026-12-22",
+      "time": "12:00",
+      "shop": "CentreSouq",
+      "amount": 45.15
     }
   ]
 }
