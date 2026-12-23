@@ -842,6 +842,18 @@
       "time": "12:00",
       "shop": "CentreSouq",
       "amount": 45.15
+    },
+    {
+      "date": "2026-12-23",
+      "time": "10:59",
+      "shop": "The Pablo Cafeteria",
+      "amount": 10.00
+    },
+    {
+      "date": "2026-12-23",
+      "time": "23:49",
+      "shop": "Koukh Al Shay Cafeteria",
+      "amount": 22.00
     }
   ]
 }
