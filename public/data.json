@@ -854,6 +854,18 @@
       "time": "23:49",
       "shop": "Koukh Al Shay Cafeteria",
       "amount": 22.00
+    },
+    {
+      "date": "2026-12-23",
+      "time": "19:14",
+      "shop": "Food Day Spmkt",
+      "amount": 15.35
+    },
+    {
+      "date": "2026-12-23",
+      "time": "21:02",
+      "shop": "Food Day Spmkt",
+      "amount": 1.00
     }
   ]
 }
