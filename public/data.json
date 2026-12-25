@@ -884,6 +884,24 @@
       "time": "19:28",
       "shop": "Unique Tower Supermarket",
       "amount": 6.50
+    },
+    {
+      "date": "2026-12-25",
+      "time": "10:47",
+      "shop": "Prime Towers Supermarket",
+      "amount": 7.00
+    },
+    {
+      "date": "2026-12-25",
+      "time": "13:24",
+      "shop": "Star Express Supermarket",
+      "amount": 2.05
+    },
+    {
+      "date": "2026-12-25",
+      "time": "14:08",
+      "shop": "Fine Towers Supermarket",
+      "amount": 9.00
     }
   ]
 }
