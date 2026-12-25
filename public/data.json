@@ -902,6 +902,12 @@
       "time": "14:08",
       "shop": "Fine Towers Supermarket",
       "amount": 9.00
+    },
+    {
+      "date": "2026-12-25",
+      "time": "23:16",
+      "shop": "Koukh Al Shay Cafeteria",
+      "amount": 20.00
     }
   ]
 }
