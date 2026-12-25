@@ -866,6 +866,24 @@
       "time": "21:02",
       "shop": "Food Day Spmkt",
       "amount": 1.00
+    },
+    {
+      "date": "2026-12-24",
+      "time": "11:06",
+      "shop": "Prime Towers Supermarket",
+      "amount": 10.75
+    },
+    {
+      "date": "2026-12-24",
+      "time": "15:06",
+      "shop": "West Zone Fresh Supermarket",
+      "amount": 69.64
+    },
+    {
+      "date": "2026-12-24",
+      "time": "19:28",
+      "shop": "Unique Tower Supermarket",
+      "amount": 6.50
     }
   ]
 }
